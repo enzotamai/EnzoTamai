@@ -1,5 +1,5 @@
 
-# 👩🏻‍💻 Enzo Tamai
+#  Enzo Tamai
 
 **`Desenvolvedor FullStack`**
 
